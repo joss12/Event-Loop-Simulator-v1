@@ -1,0 +1,9 @@
+t,type,detail
+0,SCRIPT,"begin"
+0,SCRIPT,"end"
+0,PHASE,"close"
+0,CALL,"close"
+0,PHASE,"timers"
+0,CALL,"timer@0"
+0,PHASE,"check"
+0,CALL,"immediate"

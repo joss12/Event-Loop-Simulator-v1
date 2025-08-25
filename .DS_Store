@@ -1,0 +1,15 @@
+
+---
+
+## C) (Optional) `package.json` scripts
+Add these for convenience:
+
+```json
+{
+  "scripts": {
+    "test": "node --test",
+    "trace:demo": "node scratch/trace_demo.js",
+    "clean:out": "node -e \"require('node:fs').rmSync('.out',{recursive:true,force:true})\""
+  }
+}
+

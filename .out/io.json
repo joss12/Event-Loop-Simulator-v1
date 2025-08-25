@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "generatedAt": "2025-08-25T04:01:01.468Z",
+  "count": 8,
+  "records": [
+    {
+      "t": 0,
+      "type": "SCRIPT",
+      "detail": "begin"
+    },
+    {
+      "t": 0,
+      "type": "SCRIPT",
+      "detail": "end"
+    },
+    {
+      "t": 0,
+      "type": "PHASE",
+      "detail": "timers"
+    },
+    {
+      "t": 0,
+      "type": "CALL",
+      "detail": "timer@0"
+    },
+    {
+      "t": 0,
+      "type": "PHASE",
+      "detail": "check"
+    },
+    {
+      "t": 0,
+      "type": "CALL",
+      "detail": "immediate"
+    },
+    {
+      "t": 5,
+      "type": "PHASE",
+      "detail": "poll"
+    },
+    {
+      "t": 5,
+      "type": "CALL",
+      "detail": "io"
+    }
+  ]
+}

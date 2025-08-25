@@ -1,0 +1,34 @@
+{
+    "name": "lab-event-loop",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Deterministic event-loop simulator with virtual time, fairness knobs, and trace export.",
+    "main": "src/loop.js",
+    "bin": {
+        "loop-run": "bin/loop-run.js"
+    },
+    "scripts": {
+        "test": "node --test",
+        "trace:demo": "node scratch/trace_demo.js",
+        "clean:out": "node -e \"require('node:fs').rmSync('.out',{recursive:true,force:true})\"",
+        "loop:basic": "loop-run --scenario=basic --trace --json=.out/basic.json --csv=.out/basic.csv --log",
+        "loop:io": "loop-run --scenario=io --trace --json=.out/io.json --csv=.out/io.csv --log",
+        "loop:intervals": "loop-run --scenario=intervals --trace --json=.out/intervals.json --csv=.out/intervals.csv --log",
+        "loop:micro": "loop-run --scenario=micro --trace --json=.out/micro.json --csv=.out/micro.csv --log"
+    },
+    "keywords": [
+        "event-loop",
+        "simulator",
+        "timers",
+        "setImmediate",
+        "microtasks",
+        "nextTick",
+        "fairness",
+        "trace"
+    ],
+    "author": "",
+    "license": "MIT",
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
